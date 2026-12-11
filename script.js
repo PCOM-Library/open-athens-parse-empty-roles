@@ -29,9 +29,9 @@ function parseVisibleRows() {
 	let rows = document.querySelectorAll('.tab-pane.active thead + tbody tr');
 	for(let r of rows) {
 		let id = r.querySelector('td:nth-of-type(2)').innerText;
-		let role = r.querySelector('td:nth-of-type(5)').innerText;
+		let role = r.querySelector('td:nth-of-type(8)').innerText;
 		let lname = r.querySelector('td:nth-of-type(6)').innerText;
-		let fname = r.querySelector('td:nth-of-type(7)').innerText;
+		let fname = r.querySelector('td:nth-of-type(5)').innerText;
 		let login = r.querySelector('td:nth-of-type(3)').innerText;
 		let datetime = login.replace(' at ',' '); // makes it Google Sheet friendly
 
